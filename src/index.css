@@ -1,0 +1,27 @@
+@import url('https://googleapis.com');
+@import "tailwindcss";
+
+@theme {
+  /* Colores principales de la marca */
+  --color-marca-naranja: #EE7213;
+  --color-marca-naranja-hover: #D6610B;
+  --color-marca-crema: #E6C299;
+  --color-marca-fondo: #FBF8F4;
+  --color-marca-texto: #2D241E;
+
+  /* Colores secundarios para etiquetas */
+  --color-badge-rosa: #D11149;
+  --color-badge-violeta: #6610F2;
+  --color-badge-celeste: #1A8FE3;
+
+  /* Tipografías */
+  --font-script: "Merengue Script", "Pacifico", cursive;
+  --font-display: "Ice Cream", "Fredoka", sans-serif;
+  --font-sans: "Nunito", sans-serif;
+}
+
+body {
+  background-color: var(--color-marca-fondo);
+  color: var(--color-marca-texto);
+  font-family: var(--font-sans);
+}
