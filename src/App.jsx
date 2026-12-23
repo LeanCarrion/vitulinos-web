@@ -4,7 +4,7 @@ import QuienesSomos from './components/home/QuienesSomos';
 import ProductCard from './components/catalogo/ProductCard';
 import { PRODUCTOS_MOCK } from './data/mockProductos';
 
-const INSTAGRAM_URL = "https://instagram.com"; 
+const INSTAGRAM_URL = "https://www.instagram.com/vitulinos_/"; 
 const WHATSAPP_URL = "https://wa.me"; // Cambiar por el número real
 
 export default function App() {
